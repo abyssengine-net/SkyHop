@@ -1,0 +1,24 @@
+/* The quit dialog pops: it starts much smaller than the other panels and overshoots further, as a
+   question that wants an answer. */
+
+.dialog {
+    align-items: center;
+    scale: 0.6;
+    transition: opacity 0.2s, scale 0.5s cubic-bezier(0.34, 1.9, 0.64, 1),
+        translate 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.dialog-text {
+    font-size: 36px;
+    color: #5d7d86;
+}
+
+.dialog-buttons {
+    display: flex;
+    column-gap: 28px;
+    padding-top: 12px;
+}
+
+.dialog-buttons > .button {
+    width: 260px;
+}

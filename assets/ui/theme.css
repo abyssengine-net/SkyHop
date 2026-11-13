@@ -1,0 +1,353 @@
+/* Sky Hop's theme: its colors, its font, and how every control looks and moves, beneath each
+   document's own sheet. Every move in the game is here or in a document's sheet; the code only adds
+   and removes classes. */
+
+@font-face { font-family: "Fredoka"; src: url("fonts/Fredoka/Fredoka.ttf"); }
+
+* { font-family: "Fredoka"; }
+
+:root {
+    --coral: #ff6b57;
+    --coral-light: #ff8a78;
+    --coral-deep: #d9493a;
+    --mint: #2ec4a6;
+    --sun: #ffb238;
+    --ink: #1f3a42;
+    --ink-soft: #5d7d86;
+    --paper: #ffffff;
+    --mist: #edf4f5;
+    --line: #cfdde0;
+}
+
+/* Buttons grow a little under the pointer, with a spring that overshoots and settles, and sink
+   onto their edge as they are pressed. */
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 18px 40px;
+    border-radius: 26px;
+    background-color: var(--coral);
+    box-shadow: 0px 10px 0px var(--coral-deep);
+    transition: scale 0.35s cubic-bezier(0.34, 1.56, 0.64, 1), background-color 0.2s,
+        translate 0.1s ease-out, box-shadow 0.1s ease-out;
+}
+
+.button:hover {
+    scale: 1.06;
+    background-color: var(--coral-light);
+}
+
+.button:active {
+    scale: 0.98;
+    translate: 0px 8px;
+    box-shadow: 0px 2px 0px var(--coral-deep);
+}
+
+.button:focus-visible {
+    outline-width: 5px;
+    outline-color: var(--paper);
+    outline-offset: 6px;
+}
+
+.card .button:focus-visible {
+    outline-color: var(--coral);
+}
+
+.button-label {
+    font-size: 44px;
+    font-weight: 600;
+    color: var(--paper);
+}
+
+.button.quiet {
+    background-color: var(--paper);
+    box-shadow: 0px 10px 0px var(--line);
+}
+
+.button.quiet:hover {
+    background-color: var(--mist);
+}
+
+.button.quiet:active {
+    box-shadow: 0px 2px 0px var(--line);
+}
+
+.button.quiet .button-label {
+    color: var(--ink);
+}
+
+/* A toggle is a switch: its knob springs across, its track fills with color. */
+
+.toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 6px 0px;
+    border-radius: 16px;
+}
+
+.toggle:focus-visible {
+    outline-width: 4px;
+    outline-color: var(--coral);
+    outline-offset: 6px;
+}
+
+.toggle-label {
+    font-size: 34px;
+    color: var(--ink);
+}
+
+.toggle-box {
+    width: 88px;
+    height: 48px;
+    border-radius: 24px;
+    background-color: var(--line);
+    transition: background-color 0.25s;
+}
+
+.toggle-knob {
+    width: 36px;
+    height: 36px;
+    margin: 6px;
+    border-radius: 18px;
+    background-color: var(--paper);
+    box-shadow: 0px 3px 6px #0b3a4440;
+    transition: translate 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), scale 0.25s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.toggle:hover .toggle-knob {
+    scale: 1.1;
+}
+
+.toggle:checked .toggle-box {
+    background-color: var(--mint);
+}
+
+.toggle:checked .toggle-knob {
+    translate: 40px 0px;
+}
+
+/* A slider's handle swells under the pointer, and more as it is held. */
+
+.slider {
+    width: 420px;
+    height: 40px;
+    border-radius: 20px;
+}
+
+.slider:focus-visible {
+    outline-width: 4px;
+    outline-color: var(--coral);
+    outline-offset: 6px;
+}
+
+.slider-rail {
+    position: absolute;
+    left: 0px;
+    right: 0px;
+    top: 15px;
+    height: 10px;
+    border-radius: 5px;
+    background-color: var(--line);
+}
+
+.slider-track {
+    position: absolute;
+    left: 0px;
+    right: 40px;
+    top: 0px;
+    bottom: 0px;
+}
+
+.slider-handle {
+    position: absolute;
+    width: 40px;
+    height: 40px;
+    border-radius: 20px;
+    background-color: var(--coral);
+    box-shadow: 0px 4px 0px var(--coral-deep);
+    transition: scale 0.3s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.slider:hover .slider-handle {
+    scale: 1.15;
+}
+
+.slider:active .slider-handle {
+    scale: 1.3;
+}
+
+/* A dropdown's arrow turns over as it opens, and its list unfolds from the top: it is scaled from
+   its top edge, its transform-origin, as it fades in. */
+
+.dropdown {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 420px;
+    height: 68px;
+    padding: 0px 26px;
+    border-radius: 20px;
+    background-color: var(--mist);
+    transition: background-color 0.2s;
+}
+
+.dropdown:hover {
+    background-color: #e1edef;
+}
+
+.dropdown:focus-visible {
+    outline-width: 4px;
+    outline-color: var(--coral);
+    outline-offset: 6px;
+}
+
+.dropdown-label {
+    font-size: 34px;
+    color: var(--ink);
+}
+
+.dropdown-arrow {
+    width: 16px;
+    height: 16px;
+    border-right-width: 5px;
+    border-bottom-width: 5px;
+    border-color: var(--ink);
+    rotate: 45deg;
+    transition: rotate 0.35s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.dropdown.open .dropdown-arrow {
+    rotate: 225deg;
+}
+
+.dropdown-list {
+    position: absolute;
+    flex-direction: column;
+    row-gap: 4px;
+    overflow-y: scroll;
+    padding: 8px;
+    border-radius: 20px;
+    background-color: var(--paper);
+    box-shadow: 0px 18px 40px #0b3a4455;
+    max-height: 380px;
+    transform-origin: top;
+}
+
+.dropdown-list.under {
+    animation: unfold 0.3s cubic-bezier(0.2, 0.8, 0.2, 1) backwards;
+}
+
+@keyframes unfold {
+    from { opacity: 0; scale: 1 0.6; }
+}
+
+.dropdown-option {
+    flex-shrink: 0;
+    padding: 12px 20px;
+    border-radius: 14px;
+    font-size: 32px;
+    color: var(--ink);
+    transition: background-color 0.15s;
+}
+
+.dropdown-option:hover {
+    background-color: var(--mist);
+}
+
+.dropdown-option:checked {
+    color: var(--coral);
+}
+
+.dropdown-option:focus-visible {
+    background-color: #ffe7b8;
+}
+
+.dropdown-list.centered {
+    width: 80vw;
+    max-height: 70vh;
+}
+
+.dropdown-backdrop {
+    background-color: #0e3a4466;
+}
+
+/* A panel over the title screen: the screen behind it dims, the panel springs up from a little
+   smaller, and as it closes it plays the same backwards before it is hidden. Its visibility waits for
+   its transition to end, so it stays seen while it goes, then takes no clicks. */
+
+.overlay {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    visibility: hidden;
+    transition: visibility 0.35s;
+}
+
+.overlay.open {
+    visibility: visible;
+}
+
+.backdrop {
+    position: absolute;
+    left: 0px;
+    top: 0px;
+    width: 100%;
+    height: 100%;
+    background-color: #0e3a4466;
+    opacity: 0;
+    transition: opacity 0.3s;
+}
+
+.overlay.open > .backdrop {
+    opacity: 1;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    row-gap: 32px;
+    padding: 48px 64px;
+    border-radius: 44px;
+    background-color: var(--paper);
+    box-shadow: 0px 26px 60px #0b3a4455;
+    opacity: 0;
+    scale: 0.85;
+    translate: 0px 40px;
+    transition: opacity 0.2s, scale 0.4s cubic-bezier(0.34, 1.56, 0.64, 1),
+        translate 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.overlay.open > .card {
+    opacity: 1;
+    scale: 1;
+    translate: 0px 0px;
+}
+
+.card-title {
+    font-size: 68px;
+    font-weight: 700;
+    color: var(--coral);
+}
+
+.card-footer {
+    display: flex;
+    justify-content: flex-end;
+    column-gap: 24px;
+}
+
+/* Reduce Motion, from Settings: every move ends where it would, at once. */
+
+.reduce-motion * {
+    transition-duration: 0s !important;
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+    animation-iteration-count: 1 !important;
+}

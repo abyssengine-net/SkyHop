@@ -1,0 +1,254 @@
+{
+  "abyssScene": 9,
+  "ui": {
+    "class": "MainMenu"
+  },
+  "assets": [],
+  "entities": [
+    {
+      "id": 91000000000001,
+      "name": "Screen",
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "screen"
+        },
+        "UiStyleSheets": {
+          "sheets": [
+            {
+              "css": "ui/main-menu.css",
+              "guid": "eb4002199c2b421d86a909e96f1fc62b"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": 91000000000002,
+      "name": "Sun",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "sun"
+        }
+      }
+    },
+    {
+      "id": 91000000000003,
+      "name": "Cloud A",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "cloud cloud-a"
+        }
+      }
+    },
+    {
+      "id": 91000000000004,
+      "name": "Cloud B",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "cloud cloud-b"
+        }
+      }
+    },
+    {
+      "id": 91000000000005,
+      "name": "Cloud C",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "cloud cloud-c"
+        }
+      }
+    },
+    {
+      "id": 91000000000006,
+      "name": "Hill Back",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "hill hill-back"
+        }
+      }
+    },
+    {
+      "id": 91000000000007,
+      "name": "Hill Front",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "hill hill-front"
+        }
+      }
+    },
+    {
+      "id": 91000000000008,
+      "name": "Title Block",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "title-block"
+        }
+      }
+    },
+    {
+      "id": 91000000000009,
+      "name": "Title",
+      "parent": 7,
+      "components": {
+        "Text": {
+          "0": "Sky Hop"
+        },
+        "UiClasses": {
+          "0": "title"
+        }
+      }
+    },
+    {
+      "id": 91000000000010,
+      "name": "Tagline",
+      "parent": 7,
+      "components": {
+        "Text": {
+          "0": "Every button has a little bounce"
+        },
+        "UiClasses": {
+          "0": "tagline"
+        }
+      }
+    },
+    {
+      "id": 91000000000011,
+      "name": "Menu",
+      "parent": 0,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "menu"
+        }
+      }
+    },
+    {
+      "id": 91000000000012,
+      "name": "Play",
+      "parent": 10,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "button"
+        }
+      }
+    },
+    {
+      "id": 91000000000013,
+      "name": "Play Label",
+      "parent": 11,
+      "components": {
+        "Text": {
+          "0": "Play"
+        },
+        "UiClasses": {
+          "0": "button-label"
+        }
+      }
+    },
+    {
+      "id": 91000000000014,
+      "name": "Levels",
+      "parent": 10,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "button"
+        }
+      }
+    },
+    {
+      "id": 91000000000015,
+      "name": "Levels Label",
+      "parent": 13,
+      "components": {
+        "Text": {
+          "0": "Level Select"
+        },
+        "UiClasses": {
+          "0": "button-label"
+        }
+      }
+    },
+    {
+      "id": 91000000000016,
+      "name": "Settings",
+      "parent": 10,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "button"
+        }
+      }
+    },
+    {
+      "id": 91000000000017,
+      "name": "Settings Label",
+      "parent": 15,
+      "components": {
+        "Text": {
+          "0": "Settings"
+        },
+        "UiClasses": {
+          "0": "button-label"
+        }
+      }
+    },
+    {
+      "id": 91000000000018,
+      "name": "Quit",
+      "parent": 10,
+      "components": {
+        "Node": {},
+        "Button": {},
+        "UiClasses": {
+          "0": "button quiet"
+        }
+      }
+    },
+    {
+      "id": 91000000000019,
+      "name": "Quit Label",
+      "parent": 17,
+      "components": {
+        "Text": {
+          "0": "Quit"
+        },
+        "UiClasses": {
+          "0": "button-label"
+        }
+      }
+    },
+    {
+      "id": 91000000000020,
+      "name": "Credit",
+      "parent": 0,
+      "components": {
+        "Text": {
+          "0": "An example of Abyss Engine style sheets"
+        },
+        "UiClasses": {
+          "0": "credit"
+        }
+      }
+    }
+  ]
+}

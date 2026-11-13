@@ -1,0 +1,99 @@
+/* A level's card: it lifts under the pointer, its shadow growing beneath it, and sinks as it is
+   pressed. A locked one shakes its head when pressed: the code gives it the class "shake" for the
+   animation's length. */
+
+.level {
+    width: 250px;
+    height: 260px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    row-gap: 12px;
+    border-radius: 34px;
+    background-color: #ffffff;
+    border: 4px solid #e3ecee;
+    box-shadow: 0px 8px 0px #cfdde0;
+    transition: translate 0.3s cubic-bezier(0.34, 1.56, 0.64, 1), scale 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+        box-shadow 0.3s, border-color 0.2s;
+}
+
+.level:hover {
+    translate: 0px -12px;
+    border-color: #ffc2b8;
+    box-shadow: 0px 22px 0px #cfdde0;
+}
+
+.level:active {
+    scale: 0.96;
+}
+
+.level:focus-visible {
+    outline-width: 5px;
+    outline-color: #ff6b57;
+    outline-offset: 6px;
+}
+
+.level-number {
+    font-size: 104px;
+    font-weight: 700;
+    color: #ff6b57;
+}
+
+.level-name {
+    font-size: 28px;
+    color: #5d7d86;
+}
+
+.stars {
+    display: flex;
+    column-gap: 14px;
+    padding-top: 6px;
+}
+
+.star {
+    width: 24px;
+    height: 24px;
+    border-radius: 6px;
+    rotate: 45deg;
+    background-color: #e3ecee;
+}
+
+.star.earned {
+    background-color: #ffb238;
+}
+
+.lock {
+    display: none;
+    font-size: 30px;
+    color: #8aa3aa;
+}
+
+.level.locked {
+    background-color: #f1f6f7;
+}
+
+.level.locked .level-number {
+    color: #c4d3d7;
+}
+
+.level.locked .stars {
+    display: none;
+}
+
+.level.locked .lock {
+    display: flex;
+}
+
+.level.shake {
+    animation: shake 0.45s ease-in-out;
+}
+
+@keyframes shake {
+    0% { translate: 0px 0px; }
+    20% { translate: -16px 0px; }
+    40% { translate: 14px 0px; }
+    60% { translate: -9px 0px; }
+    80% { translate: 5px 0px; }
+    100% { translate: 0px 0px; }
+}
