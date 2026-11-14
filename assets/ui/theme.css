@@ -2,7 +2,7 @@
    document's own sheet. Every move in the game is here or in a document's sheet; the code only adds
    and removes classes. */
 
-@font-face { font-family: "Fredoka"; src: url("fonts/Fredoka/Fredoka.ttf"); }
+@font-face { font-family: "Fredoka"; src: url("/fonts/Fredoka/Fredoka.ttf"); }
 
 * { font-family: "Fredoka"; }
 
@@ -267,6 +267,7 @@
 
 .dropdown-list.centered {
     width: 80vw;
+    max-width: 600px;
     max-height: 70vh;
 }
 

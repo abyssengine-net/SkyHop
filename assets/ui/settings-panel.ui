@@ -515,6 +515,97 @@
       }
     },
     {
+      "id": 92000000000068,
+      "name": "Frame Rate Row",
+      "parent": 30,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "setting"
+        }
+      }
+    },
+    {
+      "id": 92000000000069,
+      "name": "Frame Rate Text",
+      "parent": 41,
+      "components": {
+        "Text": {
+          "0": "Frame rate"
+        },
+        "UiClasses": {
+          "0": "setting-label"
+        }
+      }
+    },
+    {
+      "id": 92000000000070,
+      "name": "Frame Rate",
+      "parent": 41,
+      "components": {
+        "Node": {},
+        "UiDropdown": {
+          "picked": 0,
+          "opens": "Auto"
+        },
+        "UiClasses": {
+          "0": "dropdown"
+        }
+      }
+    },
+    {
+      "id": 92000000000071,
+      "name": "Frame Rate Label",
+      "parent": 43,
+      "components": {
+        "Text": {
+          "0": "60 fps"
+        },
+        "UiDropdownLabel": {},
+        "UiClasses": {
+          "0": "dropdown-label"
+        }
+      }
+    },
+    {
+      "id": 92000000000072,
+      "name": "Frame Rate Arrow",
+      "parent": 43,
+      "components": {
+        "Node": {},
+        "UiClasses": {
+          "0": "dropdown-arrow"
+        }
+      }
+    },
+    {
+      "id": 92000000000073,
+      "name": "Frame Rate List",
+      "parent": 43,
+      "components": {
+        "Node": {},
+        "ScrollArea": {},
+        "UiDropdownList": {},
+        "UiClasses": {
+          "0": "dropdown-list"
+        }
+      }
+    },
+    {
+      "id": 92000000000074,
+      "name": "Frame Rate Option",
+      "parent": 46,
+      "components": {
+        "Text": {
+          "0": "60 fps"
+        },
+        "UiDropdownOption": {},
+        "UiClasses": {
+          "0": "dropdown-option"
+        }
+      }
+    },
+    {
       "id": 92000000000042,
       "name": "Fullscreen",
       "parent": 30,
@@ -529,7 +620,7 @@
     {
       "id": 92000000000043,
       "name": "Fullscreen Label",
-      "parent": 41,
+      "parent": 48,
       "components": {
         "Text": {
           "0": "Fullscreen"
@@ -542,7 +633,7 @@
     {
       "id": 92000000000044,
       "name": "Fullscreen Box",
-      "parent": 41,
+      "parent": 48,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -553,7 +644,7 @@
     {
       "id": 92000000000045,
       "name": "Fullscreen Knob",
-      "parent": 43,
+      "parent": 50,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -576,7 +667,7 @@
     {
       "id": 92000000000047,
       "name": "Reduce Motion Label",
-      "parent": 45,
+      "parent": 52,
       "components": {
         "Text": {
           "0": "Reduce motion"
@@ -589,7 +680,7 @@
     {
       "id": 92000000000048,
       "name": "Reduce Motion Box",
-      "parent": 45,
+      "parent": 52,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -600,7 +691,7 @@
     {
       "id": 92000000000049,
       "name": "Reduce Motion Knob",
-      "parent": 47,
+      "parent": 54,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -622,7 +713,7 @@
     {
       "id": 92000000000051,
       "name": "Speed Row",
-      "parent": 49,
+      "parent": 56,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -633,7 +724,7 @@
     {
       "id": 92000000000052,
       "name": "Speed Text",
-      "parent": 50,
+      "parent": 57,
       "components": {
         "Text": {
           "0": "Camera speed"
@@ -646,7 +737,7 @@
     {
       "id": 92000000000053,
       "name": "Camera Speed",
-      "parent": 50,
+      "parent": 57,
       "components": {
         "Node": {},
         "Slider": {},
@@ -661,7 +752,7 @@
     {
       "id": 92000000000054,
       "name": "Camera Speed Rail",
-      "parent": 52,
+      "parent": 59,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -672,7 +763,7 @@
     {
       "id": 92000000000055,
       "name": "Camera Speed Track",
-      "parent": 52,
+      "parent": 59,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -683,7 +774,7 @@
     {
       "id": 92000000000056,
       "name": "Camera Speed Handle",
-      "parent": 54,
+      "parent": 61,
       "components": {
         "Node": {},
         "SliderThumb": {},
@@ -695,7 +786,7 @@
     {
       "id": 92000000000057,
       "name": "Vibration",
-      "parent": 49,
+      "parent": 56,
       "components": {
         "Node": {},
         "Checkbox": {},
@@ -707,7 +798,7 @@
     {
       "id": 92000000000058,
       "name": "Vibration Label",
-      "parent": 56,
+      "parent": 63,
       "components": {
         "Text": {
           "0": "Vibration"
@@ -720,7 +811,7 @@
     {
       "id": 92000000000059,
       "name": "Vibration Box",
-      "parent": 56,
+      "parent": 63,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -731,7 +822,7 @@
     {
       "id": 92000000000060,
       "name": "Vibration Knob",
-      "parent": 58,
+      "parent": 65,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -742,7 +833,7 @@
     {
       "id": 92000000000061,
       "name": "Invert Y",
-      "parent": 49,
+      "parent": 56,
       "components": {
         "Node": {},
         "Checkbox": {},
@@ -754,7 +845,7 @@
     {
       "id": 92000000000062,
       "name": "Invert Y Label",
-      "parent": 60,
+      "parent": 67,
       "components": {
         "Text": {
           "0": "Invert camera up and down"
@@ -767,7 +858,7 @@
     {
       "id": 92000000000063,
       "name": "Invert Y Box",
-      "parent": 60,
+      "parent": 67,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -778,7 +869,7 @@
     {
       "id": 92000000000064,
       "name": "Invert Y Knob",
-      "parent": 62,
+      "parent": 69,
       "components": {
         "Node": {},
         "UiClasses": {
@@ -800,7 +891,7 @@
     {
       "id": 92000000000066,
       "name": "Done",
-      "parent": 64,
+      "parent": 71,
       "components": {
         "Node": {},
         "Button": {},
@@ -812,7 +903,7 @@
     {
       "id": 92000000000067,
       "name": "Done Label",
-      "parent": 65,
+      "parent": 72,
       "components": {
         "Text": {
           "0": "Done"

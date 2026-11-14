@@ -1,0 +1,13 @@
+{
+  "abyssPlayer": 1,
+  "company": "Null Software",
+  "version": "0.1.0",
+  "copyright": "(c) Null Software LLC",
+  "identifier": "net.nullsoftware.uitransitions",
+  "window": {
+    "fullscreen": "windowed",
+    "width": 1280,
+    "height": 720,
+    "resizable": true
+  }
+}

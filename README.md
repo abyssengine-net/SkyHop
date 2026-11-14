@@ -38,7 +38,7 @@ removes classes and hears clicks.
 
 ## Running it
 
-UiTransitions needs AbyssEngine 0.3.0, installed with AbyssHub. Open the project from AbyssHub or in
+UiTransitions needs AbyssEngine 0.4.0, installed with AbyssHub. Open the project from AbyssHub or in
 the editor, open `scenes/Main.scene` and press Play. It uses no packages.
 
 ## Where each move is

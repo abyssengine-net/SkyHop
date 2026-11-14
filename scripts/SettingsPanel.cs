@@ -5,8 +5,9 @@ namespace UiTransitions;
 /// <summary>
 /// Settings, <c>ui/settings-panel.ui</c>: three tabs, each with its page. A tab picked gives the tabs
 /// a class saying which, which slides the marker under it, and its page the class <c>shown</c>, which
-/// slides it in as the last one slides out. The settings are for show, but Reduce Motion: it makes
-/// every move of the game instant.
+/// slides it in as the last one slides out. The settings are for show, but two: Reduce Motion makes
+/// every move of the game instant, and Frame Rate caps the frames at one of the rates the display
+/// refreshes at, which on a phone has the display refresh at it, or at 30.
 /// </summary>
 partial class SettingsPanel : IPanel
 {
@@ -29,6 +30,24 @@ partial class SettingsPanel : IPanel
         PlayMusic.Checked = true;
         Fullscreen.Checked = true;
         Vibration.Checked = true;
+        ShowFrameRates();
+    }
+
+    /// <summary>
+    /// Frame Rate's options, the display's refresh rates, highest first, or 60 where there is no
+    /// display to read, and 30, which a phone shows at 60, each frame for two refreshes; picked, the
+    /// cap, and with no cap the rate the display shows now.
+    /// </summary>
+    private void ShowFrameRates()
+    {
+        int[] rates = [.. World.Display.RefreshRates.Select(rate => (int)MathF.Round(rate))];
+        int[] caps = [.. (rates.Length > 0 ? rates : [60]).Append(30).Distinct()];
+
+        int shown = Math.Max(Array.IndexOf(caps, (int)MathF.Round(World.Display.RefreshRate)), 0);
+        FrameRate.SetOptions(caps.Select(cap => $"{cap} fps"));
+        FrameRate.Bind(
+            () => World.Display.FrameRateCap == 0 ? shown : Math.Max(Array.IndexOf(caps, World.Display.FrameRateCap), 0),
+            picked => World.Display.FrameRateCap = caps[picked]);
     }
 
     /// <inheritdoc/>
