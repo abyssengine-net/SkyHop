@@ -1,4 +1,4 @@
-namespace UiTransitions;
+namespace SkyHop;
 
 /// <summary>
 /// A level's card, <c>ui/level-card.ui</c>, the button it is lifting under the pointer by its sheet.

@@ -1,6 +1,6 @@
 using Abyss.Core;
 
-namespace UiTransitions;
+namespace SkyHop;
 
 /// <summary>
 /// The title screen, <c>ui/main-menu.ui</c>: its menu, and the panels it opens over itself. Each panel

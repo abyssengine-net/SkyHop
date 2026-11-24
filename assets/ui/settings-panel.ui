@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "SettingsPanel"
   },
@@ -10,9 +10,7 @@
       "name": "Overlay",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "overlay settings"
-        },
+        "UiClasses": "overlay settings",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "backdrop"
-        }
+        "UiClasses": "backdrop"
       }
     },
     {
@@ -40,9 +36,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "card settings-card"
-        }
+        "UiClasses": "card settings-card"
       }
     },
     {
@@ -50,12 +44,8 @@
       "name": "Heading",
       "parent": 2,
       "components": {
-        "Text": {
-          "0": "Settings"
-        },
-        "UiClasses": {
-          "0": "card-title"
-        }
+        "Text": "Settings",
+        "UiClasses": "card-title"
       }
     },
     {
@@ -64,9 +54,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "tabs on-audio"
-        }
+        "UiClasses": "tabs on-audio"
       }
     },
     {
@@ -76,9 +64,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab picked"
-        }
+        "UiClasses": "tab picked"
       }
     },
     {
@@ -86,12 +72,8 @@
       "name": "Audio Tab Label",
       "parent": 5,
       "components": {
-        "Text": {
-          "0": "Audio"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Audio",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -101,9 +83,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab"
-        }
+        "UiClasses": "tab"
       }
     },
     {
@@ -111,12 +91,8 @@
       "name": "Video Tab Label",
       "parent": 7,
       "components": {
-        "Text": {
-          "0": "Video"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Video",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -126,9 +102,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "tab"
-        }
+        "UiClasses": "tab"
       }
     },
     {
@@ -136,12 +110,8 @@
       "name": "Controls Tab Label",
       "parent": 9,
       "components": {
-        "Text": {
-          "0": "Controls"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Controls",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -150,9 +120,7 @@
       "parent": 4,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "tab-marker"
-        }
+        "UiClasses": "tab-marker"
       }
     },
     {
@@ -161,9 +129,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "pages"
-        }
+        "UiClasses": "pages"
       }
     },
     {
@@ -172,9 +138,7 @@
       "parent": 12,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "page shown"
-        }
+        "UiClasses": "page shown"
       }
     },
     {
@@ -183,9 +147,7 @@
       "parent": 13,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "setting"
-        }
+        "UiClasses": "setting"
       }
     },
     {
@@ -193,12 +155,8 @@
       "name": "Music Text",
       "parent": 14,
       "components": {
-        "Text": {
-          "0": "Music"
-        },
-        "UiClasses": {
-          "0": "setting-label"
-        }
+        "Text": "Music",
+        "UiClasses": "setting-label"
       }
     },
     {
@@ -208,12 +166,8 @@
       "components": {
         "Node": {},
         "Slider": {},
-        "SliderValue": {
-          "0": 0.8
-        },
-        "UiClasses": {
-          "0": "slider"
-        }
+        "SliderValue": 0.8,
+        "UiClasses": "slider"
       }
     },
     {
@@ -222,9 +176,7 @@
       "parent": 16,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "slider-rail"
-        }
+        "UiClasses": "slider-rail"
       }
     },
     {
@@ -233,9 +185,7 @@
       "parent": 16,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "slider-track"
-        }
+        "UiClasses": "slider-track"
       }
     },
     {
@@ -245,9 +195,7 @@
       "components": {
         "Node": {},
         "SliderThumb": {},
-        "UiClasses": {
-          "0": "slider-handle"
-        }
+        "UiClasses": "slider-handle"
       }
     },
     {
@@ -256,9 +204,7 @@
       "parent": 13,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "setting"
-        }
+        "UiClasses": "setting"
       }
     },
     {
@@ -266,12 +212,8 @@
       "name": "Effects Text",
       "parent": 20,
       "components": {
-        "Text": {
-          "0": "Sound effects"
-        },
-        "UiClasses": {
-          "0": "setting-label"
-        }
+        "Text": "Sound effects",
+        "UiClasses": "setting-label"
       }
     },
     {
@@ -281,12 +223,8 @@
       "components": {
         "Node": {},
         "Slider": {},
-        "SliderValue": {
-          "0": 0.6
-        },
-        "UiClasses": {
-          "0": "slider"
-        }
+        "SliderValue": 0.6,
+        "UiClasses": "slider"
       }
     },
     {
@@ -295,9 +233,7 @@
       "parent": 22,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "slider-rail"
-        }
+        "UiClasses": "slider-rail"
       }
     },
     {
@@ -306,9 +242,7 @@
       "parent": 22,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "slider-track"
-        }
+        "UiClasses": "slider-track"
       }
     },
     {
@@ -318,9 +252,7 @@
       "components": {
         "Node": {},
         "SliderThumb": {},
-        "UiClasses": {
-          "0": "slider-handle"
-        }
+        "UiClasses": "slider-handle"
       }
     },
     {
@@ -330,9 +262,7 @@
       "components": {
         "Node": {},
         "Checkbox": {},
-        "UiClasses": {
-          "0": "toggle"
-        }
+        "UiClasses": "toggle"
       }
     },
     {
@@ -340,12 +270,8 @@
       "name": "Play Music Label",
       "parent": 26,
       "components": {
-        "Text": {
-          "0": "Play music in menus"
-        },
-        "UiClasses": {
-          "0": "toggle-label"
-        }
+        "Text": "Play music in menus",
+        "UiClasses": "toggle-label"
       }
     },
     {
@@ -354,9 +280,7 @@
       "parent": 26,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-box"
-        }
+        "UiClasses": "toggle-box"
       }
     },
     {
@@ -365,9 +289,7 @@
       "parent": 28,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-knob"
-        }
+        "UiClasses": "toggle-knob"
       }
     },
     {
@@ -376,9 +298,7 @@
       "parent": 12,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "page"
-        }
+        "UiClasses": "page"
       }
     },
     {
@@ -387,9 +307,7 @@
       "parent": 30,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "setting"
-        }
+        "UiClasses": "setting"
       }
     },
     {
@@ -397,12 +315,8 @@
       "name": "Quality Text",
       "parent": 31,
       "components": {
-        "Text": {
-          "0": "Quality"
-        },
-        "UiClasses": {
-          "0": "setting-label"
-        }
+        "Text": "Quality",
+        "UiClasses": "setting-label"
       }
     },
     {
@@ -415,9 +329,7 @@
           "picked": 2,
           "opens": "Auto"
         },
-        "UiClasses": {
-          "0": "dropdown"
-        }
+        "UiClasses": "dropdown"
       }
     },
     {
@@ -425,13 +337,9 @@
       "name": "Quality Label",
       "parent": 33,
       "components": {
-        "Text": {
-          "0": "High"
-        },
+        "Text": "High",
         "UiDropdownLabel": {},
-        "UiClasses": {
-          "0": "dropdown-label"
-        }
+        "UiClasses": "dropdown-label"
       }
     },
     {
@@ -440,9 +348,7 @@
       "parent": 33,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "dropdown-arrow"
-        }
+        "UiClasses": "dropdown-arrow"
       }
     },
     {
@@ -453,9 +359,7 @@
         "Node": {},
         "ScrollArea": {},
         "UiDropdownList": {},
-        "UiClasses": {
-          "0": "dropdown-list"
-        }
+        "UiClasses": "dropdown-list"
       }
     },
     {
@@ -463,13 +367,9 @@
       "name": "Quality Low",
       "parent": 36,
       "components": {
-        "Text": {
-          "0": "Low"
-        },
+        "Text": "Low",
         "UiDropdownOption": {},
-        "UiClasses": {
-          "0": "dropdown-option"
-        }
+        "UiClasses": "dropdown-option"
       }
     },
     {
@@ -477,13 +377,9 @@
       "name": "Quality Medium",
       "parent": 36,
       "components": {
-        "Text": {
-          "0": "Medium"
-        },
+        "Text": "Medium",
         "UiDropdownOption": {},
-        "UiClasses": {
-          "0": "dropdown-option"
-        }
+        "UiClasses": "dropdown-option"
       }
     },
     {
@@ -491,13 +387,9 @@
       "name": "Quality High",
       "parent": 36,
       "components": {
-        "Text": {
-          "0": "High"
-        },
+        "Text": "High",
         "UiDropdownOption": {},
-        "UiClasses": {
-          "0": "dropdown-option"
-        }
+        "UiClasses": "dropdown-option"
       }
     },
     {
@@ -505,13 +397,9 @@
       "name": "Quality Ultra",
       "parent": 36,
       "components": {
-        "Text": {
-          "0": "Ultra"
-        },
+        "Text": "Ultra",
         "UiDropdownOption": {},
-        "UiClasses": {
-          "0": "dropdown-option"
-        }
+        "UiClasses": "dropdown-option"
       }
     },
     {
@@ -520,9 +408,7 @@
       "parent": 30,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "setting"
-        }
+        "UiClasses": "setting"
       }
     },
     {
@@ -530,12 +416,8 @@
       "name": "Frame Rate Text",
       "parent": 41,
       "components": {
-        "Text": {
-          "0": "Frame rate"
-        },
-        "UiClasses": {
-          "0": "setting-label"
-        }
+        "Text": "Frame rate",
+        "UiClasses": "setting-label"
       }
     },
     {
@@ -548,9 +430,7 @@
           "picked": 0,
           "opens": "Auto"
         },
-        "UiClasses": {
-          "0": "dropdown"
-        }
+        "UiClasses": "dropdown"
       }
     },
     {
@@ -558,13 +438,9 @@
       "name": "Frame Rate Label",
       "parent": 43,
       "components": {
-        "Text": {
-          "0": "60 fps"
-        },
+        "Text": "60 fps",
         "UiDropdownLabel": {},
-        "UiClasses": {
-          "0": "dropdown-label"
-        }
+        "UiClasses": "dropdown-label"
       }
     },
     {
@@ -573,9 +449,7 @@
       "parent": 43,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "dropdown-arrow"
-        }
+        "UiClasses": "dropdown-arrow"
       }
     },
     {
@@ -586,9 +460,7 @@
         "Node": {},
         "ScrollArea": {},
         "UiDropdownList": {},
-        "UiClasses": {
-          "0": "dropdown-list"
-        }
+        "UiClasses": "dropdown-list"
       }
     },
     {
@@ -596,13 +468,9 @@
       "name": "Frame Rate Option",
       "parent": 46,
       "components": {
-        "Text": {
-          "0": "60 fps"
-        },
+        "Text": "60 fps",
         "UiDropdownOption": {},
-        "UiClasses": {
-          "0": "dropdown-option"
-        }
+        "UiClasses": "dropdown-option"
       }
     },
     {
@@ -612,9 +480,7 @@
       "components": {
         "Node": {},
         "Checkbox": {},
-        "UiClasses": {
-          "0": "toggle"
-        }
+        "UiClasses": "toggle"
       }
     },
     {
@@ -622,12 +488,8 @@
       "name": "Fullscreen Label",
       "parent": 48,
       "components": {
-        "Text": {
-          "0": "Fullscreen"
-        },
-        "UiClasses": {
-          "0": "toggle-label"
-        }
+        "Text": "Fullscreen",
+        "UiClasses": "toggle-label"
       }
     },
     {
@@ -636,9 +498,7 @@
       "parent": 48,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-box"
-        }
+        "UiClasses": "toggle-box"
       }
     },
     {
@@ -647,9 +507,7 @@
       "parent": 50,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-knob"
-        }
+        "UiClasses": "toggle-knob"
       }
     },
     {
@@ -659,9 +517,7 @@
       "components": {
         "Node": {},
         "Checkbox": {},
-        "UiClasses": {
-          "0": "toggle"
-        }
+        "UiClasses": "toggle"
       }
     },
     {
@@ -669,12 +525,8 @@
       "name": "Reduce Motion Label",
       "parent": 52,
       "components": {
-        "Text": {
-          "0": "Reduce motion"
-        },
-        "UiClasses": {
-          "0": "toggle-label"
-        }
+        "Text": "Reduce motion",
+        "UiClasses": "toggle-label"
       }
     },
     {
@@ -683,9 +535,7 @@
       "parent": 52,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-box"
-        }
+        "UiClasses": "toggle-box"
       }
     },
     {
@@ -694,9 +544,7 @@
       "parent": 54,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-knob"
-        }
+        "UiClasses": "toggle-knob"
       }
     },
     {
@@ -705,9 +553,7 @@
       "parent": 12,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "page"
-        }
+        "UiClasses": "page"
       }
     },
     {
@@ -716,9 +562,7 @@
       "parent": 56,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "setting"
-        }
+        "UiClasses": "setting"
       }
     },
     {
@@ -726,12 +570,8 @@
       "name": "Speed Text",
       "parent": 57,
       "components": {
-        "Text": {
-          "0": "Camera speed"
-        },
-        "UiClasses": {
-          "0": "setting-label"
-        }
+        "Text": "Camera speed",
+        "UiClasses": "setting-label"
       }
     },
     {
@@ -741,12 +581,8 @@
       "components": {
         "Node": {},
         "Slider": {},
-        "SliderValue": {
-          "0": 0.5
-        },
-        "UiClasses": {
-          "0": "slider"
-        }
+        "SliderValue": 0.5,
+        "UiClasses": "slider"
       }
     },
     {
@@ -755,9 +591,7 @@
       "parent": 59,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "slider-rail"
-        }
+        "UiClasses": "slider-rail"
       }
     },
     {
@@ -766,9 +600,7 @@
       "parent": 59,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "slider-track"
-        }
+        "UiClasses": "slider-track"
       }
     },
     {
@@ -778,9 +610,7 @@
       "components": {
         "Node": {},
         "SliderThumb": {},
-        "UiClasses": {
-          "0": "slider-handle"
-        }
+        "UiClasses": "slider-handle"
       }
     },
     {
@@ -790,9 +620,7 @@
       "components": {
         "Node": {},
         "Checkbox": {},
-        "UiClasses": {
-          "0": "toggle"
-        }
+        "UiClasses": "toggle"
       }
     },
     {
@@ -800,12 +628,8 @@
       "name": "Vibration Label",
       "parent": 63,
       "components": {
-        "Text": {
-          "0": "Vibration"
-        },
-        "UiClasses": {
-          "0": "toggle-label"
-        }
+        "Text": "Vibration",
+        "UiClasses": "toggle-label"
       }
     },
     {
@@ -814,9 +638,7 @@
       "parent": 63,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-box"
-        }
+        "UiClasses": "toggle-box"
       }
     },
     {
@@ -825,9 +647,7 @@
       "parent": 65,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-knob"
-        }
+        "UiClasses": "toggle-knob"
       }
     },
     {
@@ -837,9 +657,7 @@
       "components": {
         "Node": {},
         "Checkbox": {},
-        "UiClasses": {
-          "0": "toggle"
-        }
+        "UiClasses": "toggle"
       }
     },
     {
@@ -847,12 +665,8 @@
       "name": "Invert Y Label",
       "parent": 67,
       "components": {
-        "Text": {
-          "0": "Invert camera up and down"
-        },
-        "UiClasses": {
-          "0": "toggle-label"
-        }
+        "Text": "Invert camera up and down",
+        "UiClasses": "toggle-label"
       }
     },
     {
@@ -861,9 +675,7 @@
       "parent": 67,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-box"
-        }
+        "UiClasses": "toggle-box"
       }
     },
     {
@@ -872,9 +684,7 @@
       "parent": 69,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toggle-knob"
-        }
+        "UiClasses": "toggle-knob"
       }
     },
     {
@@ -883,9 +693,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "card-footer"
-        }
+        "UiClasses": "card-footer"
       }
     },
     {
@@ -895,9 +703,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button"
-        }
+        "UiClasses": "button"
       }
     },
     {
@@ -905,12 +711,8 @@
       "name": "Done Label",
       "parent": 72,
       "components": {
-        "Text": {
-          "0": "Done"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Done",
+        "UiClasses": "button-label"
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "MainMenu"
   },
@@ -10,9 +10,7 @@
       "name": "Screen",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "screen"
-        },
+        "UiClasses": "screen",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "sun"
-        }
+        "UiClasses": "sun"
       }
     },
     {
@@ -40,9 +36,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "cloud cloud-a"
-        }
+        "UiClasses": "cloud cloud-a"
       }
     },
     {
@@ -51,9 +45,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "cloud cloud-b"
-        }
+        "UiClasses": "cloud cloud-b"
       }
     },
     {
@@ -62,9 +54,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "cloud cloud-c"
-        }
+        "UiClasses": "cloud cloud-c"
       }
     },
     {
@@ -73,9 +63,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "hill hill-back"
-        }
+        "UiClasses": "hill hill-back"
       }
     },
     {
@@ -84,9 +72,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "hill hill-front"
-        }
+        "UiClasses": "hill hill-front"
       }
     },
     {
@@ -95,9 +81,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "title-block"
-        }
+        "UiClasses": "title-block"
       }
     },
     {
@@ -105,12 +89,8 @@
       "name": "Title",
       "parent": 7,
       "components": {
-        "Text": {
-          "0": "Sky Hop"
-        },
-        "UiClasses": {
-          "0": "title"
-        }
+        "Text": "Sky Hop",
+        "UiClasses": "title"
       }
     },
     {
@@ -118,12 +98,8 @@
       "name": "Tagline",
       "parent": 7,
       "components": {
-        "Text": {
-          "0": "Every button has a little bounce"
-        },
-        "UiClasses": {
-          "0": "tagline"
-        }
+        "Text": "Every button has a little bounce",
+        "UiClasses": "tagline"
       }
     },
     {
@@ -132,9 +108,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "menu"
-        }
+        "UiClasses": "menu"
       }
     },
     {
@@ -144,9 +118,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button"
-        }
+        "UiClasses": "button"
       }
     },
     {
@@ -154,12 +126,8 @@
       "name": "Play Label",
       "parent": 11,
       "components": {
-        "Text": {
-          "0": "Play"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Play",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -169,9 +137,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button"
-        }
+        "UiClasses": "button"
       }
     },
     {
@@ -179,12 +145,8 @@
       "name": "Levels Label",
       "parent": 13,
       "components": {
-        "Text": {
-          "0": "Level Select"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Level Select",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -194,9 +156,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button"
-        }
+        "UiClasses": "button"
       }
     },
     {
@@ -204,12 +164,8 @@
       "name": "Settings Label",
       "parent": 15,
       "components": {
-        "Text": {
-          "0": "Settings"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Settings",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -219,9 +175,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button quiet"
-        }
+        "UiClasses": "button quiet"
       }
     },
     {
@@ -229,12 +183,8 @@
       "name": "Quit Label",
       "parent": 17,
       "components": {
-        "Text": {
-          "0": "Quit"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Quit",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -242,12 +192,8 @@
       "name": "Credit",
       "parent": 0,
       "components": {
-        "Text": {
-          "0": "An example of Abyss Engine style sheets"
-        },
-        "UiClasses": {
-          "0": "credit"
-        }
+        "Text": "An example of Abyss Engine style sheets",
+        "UiClasses": "credit"
       }
     }
   ]

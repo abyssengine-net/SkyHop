@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "QuitDialog"
   },
@@ -10,9 +10,7 @@
       "name": "Overlay",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "overlay quit"
-        },
+        "UiClasses": "overlay quit",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "backdrop"
-        }
+        "UiClasses": "backdrop"
       }
     },
     {
@@ -40,9 +36,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "card dialog"
-        }
+        "UiClasses": "card dialog"
       }
     },
     {
@@ -50,12 +44,8 @@
       "name": "Heading",
       "parent": 2,
       "components": {
-        "Text": {
-          "0": "Leave Sky Hop?"
-        },
-        "UiClasses": {
-          "0": "card-title"
-        }
+        "Text": "Leave Sky Hop?",
+        "UiClasses": "card-title"
       }
     },
     {
@@ -63,12 +53,8 @@
       "name": "Message",
       "parent": 2,
       "components": {
-        "Text": {
-          "0": "Your progress is saved for next time."
-        },
-        "UiClasses": {
-          "0": "dialog-text"
-        }
+        "Text": "Your progress is saved for next time.",
+        "UiClasses": "dialog-text"
       }
     },
     {
@@ -77,9 +63,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "dialog-buttons"
-        }
+        "UiClasses": "dialog-buttons"
       }
     },
     {
@@ -89,9 +73,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button quiet"
-        }
+        "UiClasses": "button quiet"
       }
     },
     {
@@ -99,12 +81,8 @@
       "name": "Stay Label",
       "parent": 6,
       "components": {
-        "Text": {
-          "0": "Stay"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Stay",
+        "UiClasses": "button-label"
       }
     },
     {
@@ -114,9 +92,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button"
-        }
+        "UiClasses": "button"
       }
     },
     {
@@ -124,12 +100,8 @@
       "name": "Leave Label",
       "parent": 8,
       "components": {
-        "Text": {
-          "0": "Leave"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Leave",
+        "UiClasses": "button-label"
       }
     }
   ]

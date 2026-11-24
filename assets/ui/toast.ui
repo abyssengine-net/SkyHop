@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "Toast"
   },
@@ -10,9 +10,7 @@
       "name": "Area",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toast-area"
-        },
+        "UiClasses": "toast-area",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toast"
-        }
+        "UiClasses": "toast"
       }
     },
     {
@@ -40,9 +36,7 @@
       "parent": 1,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "toast-dot"
-        }
+        "UiClasses": "toast-dot"
       }
     },
     {
@@ -50,12 +44,8 @@
       "name": "Message",
       "parent": 1,
       "components": {
-        "Text": {
-          "0": "Saved"
-        },
-        "UiClasses": {
-          "0": "toast-text"
-        }
+        "Text": "Saved",
+        "UiClasses": "toast-text"
       }
     }
   ]

@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "LevelSelect"
   },
@@ -10,9 +10,7 @@
       "name": "Overlay",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "overlay levels"
-        },
+        "UiClasses": "overlay levels",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "backdrop"
-        }
+        "UiClasses": "backdrop"
       }
     },
     {
@@ -40,9 +36,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "card levels-card"
-        }
+        "UiClasses": "card levels-card"
       }
     },
     {
@@ -50,12 +44,8 @@
       "name": "Heading",
       "parent": 2,
       "components": {
-        "Text": {
-          "0": "Choose a level"
-        },
-        "UiClasses": {
-          "0": "card-title"
-        }
+        "Text": "Choose a level",
+        "UiClasses": "card-title"
       }
     },
     {
@@ -64,9 +54,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "level-grid"
-        }
+        "UiClasses": "level-grid"
       }
     },
     {
@@ -75,9 +63,7 @@
       "parent": 2,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "card-footer"
-        }
+        "UiClasses": "card-footer"
       }
     },
     {
@@ -87,9 +73,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "button quiet"
-        }
+        "UiClasses": "button quiet"
       }
     },
     {
@@ -97,12 +81,8 @@
       "name": "Back Label",
       "parent": 6,
       "components": {
-        "Text": {
-          "0": "Back"
-        },
-        "UiClasses": {
-          "0": "button-label"
-        }
+        "Text": "Back",
+        "UiClasses": "button-label"
       }
     }
   ]

@@ -1,6 +1,6 @@
 using Abyss.Core;
 
-namespace UiTransitions;
+namespace SkyHop;
 
 /// <summary>
 /// Settings, <c>ui/settings-panel.ui</c>: three tabs, each with its page. A tab picked gives the tabs

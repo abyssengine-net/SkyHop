@@ -1,6 +1,6 @@
 <img width="1211" height="644" alt="image" src="https://github.com/user-attachments/assets/cc4b9ef9-fdfe-4604-ab4f-09670457a9d8" />
 
-# UiTransitions
+# SkyHop
 
 The menus of a small game, Sky Hop, made with [AbyssEngine](https://abyssengine.net) to show an
 interface that moves: buttons that grow under the pointer, panels that open and close with motion,
@@ -38,7 +38,7 @@ removes classes and hears clicks.
 
 ## Running it
 
-UiTransitions needs AbyssEngine 0.4.0, installed with AbyssHub. Open the project from AbyssHub or in
+SkyHop needs AbyssEngine 0.4.0, installed with AbyssHub. Open the project from AbyssHub or in
 the editor, open `scenes/Main.scene` and press Play. It uses no packages.
 
 ## Where each move is

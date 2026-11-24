@@ -3,7 +3,7 @@
   "company": "Null Software",
   "version": "0.1.0",
   "copyright": "(c) Null Software LLC",
-  "identifier": "net.nullsoftware.uitransitions",
+  "identifier": "net.nullsoftware.skyhop",
   "window": {
     "fullscreen": "windowed",
     "width": 1280,

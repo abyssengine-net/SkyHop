@@ -1,4 +1,4 @@
-namespace UiTransitions;
+namespace SkyHop;
 
 /// <summary>
 /// A note at the top right, <c>ui/toast.ui</c>: it slides in with a message, by the class

@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "LevelCard"
   },
@@ -11,9 +11,7 @@
       "components": {
         "Node": {},
         "Button": {},
-        "UiClasses": {
-          "0": "level"
-        },
+        "UiClasses": "level",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,12 +27,8 @@
       "name": "Number",
       "parent": 0,
       "components": {
-        "Text": {
-          "0": "1"
-        },
-        "UiClasses": {
-          "0": "level-number"
-        }
+        "Text": "1",
+        "UiClasses": "level-number"
       }
     },
     {
@@ -42,12 +36,8 @@
       "name": "Name",
       "parent": 0,
       "components": {
-        "Text": {
-          "0": "Breezy Meadow"
-        },
-        "UiClasses": {
-          "0": "level-name"
-        }
+        "Text": "Breezy Meadow",
+        "UiClasses": "level-name"
       }
     },
     {
@@ -56,9 +46,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "stars"
-        }
+        "UiClasses": "stars"
       }
     },
     {
@@ -67,9 +55,7 @@
       "parent": 3,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "star"
-        }
+        "UiClasses": "star"
       }
     },
     {
@@ -78,9 +64,7 @@
       "parent": 3,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "star"
-        }
+        "UiClasses": "star"
       }
     },
     {
@@ -89,9 +73,7 @@
       "parent": 3,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "star"
-        }
+        "UiClasses": "star"
       }
     },
     {
@@ -99,12 +81,8 @@
       "name": "Lock",
       "parent": 0,
       "components": {
-        "Text": {
-          "0": "Locked"
-        },
-        "UiClasses": {
-          "0": "lock"
-        }
+        "Text": "Locked",
+        "UiClasses": "lock"
       }
     }
   ]

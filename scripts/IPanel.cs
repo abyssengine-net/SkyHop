@@ -1,4 +1,4 @@
-namespace UiTransitions;
+namespace SkyHop;
 
 /// <summary>
 /// A panel that opens over the title screen — Settings, Level Select, the quit dialog — by the class

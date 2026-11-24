@@ -1,4 +1,4 @@
-namespace UiTransitions;
+namespace SkyHop;
 
 /// <summary>
 /// The loading screen, <c>ui/loading-screen.ui</c>: shown over everything while a level loads. Its

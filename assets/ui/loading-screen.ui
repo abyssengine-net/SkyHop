@@ -1,5 +1,5 @@
 {
-  "abyssScene": 9,
+  "abyssScene": 14,
   "ui": {
     "class": "LoadingScreen"
   },
@@ -10,9 +10,7 @@
       "name": "Overlay",
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "loading"
-        },
+        "UiClasses": "loading",
         "UiStyleSheets": {
           "sheets": [
             {
@@ -29,9 +27,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "spinner"
-        }
+        "UiClasses": "spinner"
       }
     },
     {
@@ -39,12 +35,8 @@
       "name": "Loading Text",
       "parent": 0,
       "components": {
-        "Text": {
-          "0": "Loading"
-        },
-        "UiClasses": {
-          "0": "loading-text"
-        }
+        "Text": "Loading",
+        "UiClasses": "loading-text"
       }
     },
     {
@@ -52,12 +44,8 @@
       "name": "Level Name",
       "parent": 0,
       "components": {
-        "Text": {
-          "0": "Breezy Meadow"
-        },
-        "UiClasses": {
-          "0": "loading-level"
-        }
+        "Text": "Breezy Meadow",
+        "UiClasses": "loading-level"
       }
     },
     {
@@ -66,9 +54,7 @@
       "parent": 0,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "bar"
-        }
+        "UiClasses": "bar"
       }
     },
     {
@@ -77,9 +63,7 @@
       "parent": 4,
       "components": {
         "Node": {},
-        "UiClasses": {
-          "0": "bar-fill"
-        }
+        "UiClasses": "bar-fill"
       }
     }
   ]

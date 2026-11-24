@@ -1,4 +1,4 @@
-namespace UiTransitions;
+namespace SkyHop;
 
 /// <summary>A level of the game, as its card shows it.</summary>
 /// <param name="Number">Its number, from 1.</param>
